@@ -1,0 +1,6 @@
+# .bat 必须用 CRLF 换行，否则 Windows CMD 会把命令拆解报错
+*.bat text eol=crlf
+
+# 脚本与文档统一用 LF（Git 仓库内标准）
+*.py text eol=lf
+*.md text eol=lf

@@ -1,0 +1,13 @@
+# WorkBuddy 项目数据（不可上传）
+.workbuddy/
+
+# 大体积场景包与提取结果
+*.pkg
+out/
+extracted/
+
+# 临时文件
+_*.txt
+_*.json
+*.pyc
+__pycache__/
